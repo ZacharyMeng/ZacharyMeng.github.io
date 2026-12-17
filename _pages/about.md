@@ -21,6 +21,7 @@ Weikang (Zachary) is a third-year Ph.D. candidate (2023-) at [SMULL Group](https
 
 
 # News
+- *2026.12*: &nbsp;🎉🎉 Three papers are accepted to **ICLR'27**.
 - *2026.09*: &nbsp;🎉🎉 "[STILL: Selecting Tokens for Intra-Layer Hybrid Attention to Linearize LLMs](https://arxiv.org/abs/2602.02180)" is accepted to **NeurIPS'26**.
 - *2026.08*: &nbsp;🎉🎉 "[PolaFormer++: Polarity-Aware Linear Attention with Channel-wise Spikiness](https://ieeexplore.ieee.org/abstract/document/11657470/)" is accepted to 
 IEEE Transactions on Pattern Analysis and Machine Intelligence (**TPAMI**).
